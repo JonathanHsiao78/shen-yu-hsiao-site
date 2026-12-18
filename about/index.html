@@ -25,8 +25,16 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:f
 @view-transition{navigation:auto}
 .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;transform-origin:0 50%;transform:scaleX(0);animation:grow linear;animation-timeline:scroll()}
 @keyframes grow{to{transform:scaleX(1)}}
-img{max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-@media(prefers-reduced-motion:reduce){.progress{display:none}}</style>
+img{max-width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){.progress{display:none}}
+body{background:radial-gradient(1200px 600px at 80% -10%,#232a35 0,#181c22 55%)}
+h1{letter-spacing:.02em;line-height:1.35}
+h2{margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{max-width:68ch}
+a{transition:color .2s}
+img{border:1px solid var(--line);border-radius:10px}
+::selection{background:var(--accent);color:#181c22}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "蕭申渝 Shen-Yu Hsiao", "jobTitle": "Commercialization Manager", "worksFor": {"@type": "Organization", "name": "生物技術開發中心 DCB"}, "url": "https://shen-yu-hsiao-site.pages.dev/about/", "sameAs": ["https://linkedin.com/in/shen-yu-data-marketing", "https://github.com/JonathanHsiao78"]}</script></head>
 <body><div class="progress" aria-hidden="true"></div>
 <main>
