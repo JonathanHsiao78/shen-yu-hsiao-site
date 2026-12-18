@@ -40,7 +40,7 @@ a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-of
 .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;transform-origin:0 50%;transform:scaleX(0);animation:grow linear;animation-timeline:scroll()}
 @keyframes grow{to{transform:scaleX(1)}}
 img{max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-@media(prefers-reduced-motion:reduce){.progress{display:none}}</style>
+@media(prefers-reduced-motion:reduce){.progress{display:none}}@media(max-width:560px){main{padding:40px 20px}}</style>
 </head>
 <body><div class="progress" aria-hidden="true"></div>
 <main>
