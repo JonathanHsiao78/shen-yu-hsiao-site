@@ -50,6 +50,11 @@ img{border:1px solid var(--line);border-radius:10px}
 ::selection{background:var(--accent);color:#181c22}
 body>header{flex-wrap:wrap;gap:6px 16px}body>header nav{white-space:nowrap}@media(max-width:560px){body>header{padding:16px 20px!important}}
 @media(max-width:640px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{min-width:88px}th:first-child,td:first-child{min-width:104px}}
+
+:root{--bg:#0A0B0E;--surface:#12141A;--accent:#D4AF37;--fg:#F3F4F6;--muted:#9CA3AF;--line:rgba(212,175,55,.25)}
+body{font-variant-numeric:tabular-nums}
+img{border-color:var(--line)}
+table{display:block;overflow-x:auto}
 </style>
 </head>
 <body><div class="progress" aria-hidden="true"></div>
@@ -113,8 +118,8 @@ body>header{flex-wrap:wrap;gap:6px 16px}body>header nav{white-space:nowrap}@medi
 </table>
 <p>完整指標表（17 列，含定義／單位／期間／分母／限制）：<a href="citable-indicators.csv" download>可引用指標 CSV</a>。受眾版簡報：<a href="taiwan-cause-of-death-2008-2025-audience.pdf">PDF（7 頁）</a>。</p>
 
-<h2>引用格式</h2>
-<p>蕭申渝 Shen-Yu Hsiao（2026）。台灣死因結構 2008–2025：四分之三的死亡發生在 65 歲以後。https://shen-yu-hsiao-site.pages.dev/works/taiwan-cause-of-death-structure-2008-2025。資料來源：衛生福利部統計處死因統計（政府資料開放平臺 dataset 46077）。組成分析，無人口分母。</p>
+<h2>引用格式</h2><button onclick="navigator.clipboard.writeText(document.getElementById('cite').innerText);this.innerText='✓ 已複製'">複製引用</button>
+<p id="cite">蕭申渝 Shen-Yu Hsiao（2026）。台灣死因結構 2008–2025：四分之三的死亡發生在 65 歲以後。https://shen-yu-hsiao-site.pages.dev/works/taiwan-cause-of-death-structure-2008-2025。資料來源：衛生福利部統計處死因統計（政府資料開放平臺 dataset 46077）。組成分析，無人口分母。</p>
 
 <section lang="en">
 <h2>English abstract</h2>
@@ -131,5 +136,7 @@ body>header{flex-wrap:wrap;gap:6px 16px}body>header nav{white-space:nowrap}@medi
 </article>
 <footer>別讓世界的單薄，奪去你生命的厚度。｜蕭申渝 Shen-Yu Hsiao · <a href="../../">首頁</a> · <a href="../../about/">關於</a></footer>
 </main>
-</body>
+<script>
+document.querySelectorAll('img').forEach(i=>{i.style.cursor='zoom-in';i.onclick=()=>window.open(i.src,'_blank')});
+</script></body>
 </html>
