@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shen-yu-hsiao-site.pages.dev/sitemap.xml
