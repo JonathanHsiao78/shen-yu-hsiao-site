@@ -27,12 +27,16 @@ section{border-top:1px solid var(--line);padding:28px 0}
 h2{font-family:"Noto Serif TC",serif;font-size:1.25rem;margin:0 0 12px}
 .work p{margin:4px 0;color:var(--muted)}.work img{width:100%;height:auto;display:block;border:1px solid var(--line);margin:0 0 12px;background:#faf8f4}
 footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:20px}
-</style>
+@view-transition{navigation:auto}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;transform-origin:0 50%;transform:scaleX(0);animation:grow linear;animation-timeline:scroll()}
+@keyframes grow{to{transform:scaleX(1)}}
+img{max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.progress{display:none}}</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"蕭申渝","alternateName":"Shen-Yu Hsiao","jobTitle":"Commercialization Manager","worksFor":{"@type":"Organization","name":"生物技術開發中心 DCB"},"url":"https://shen-yu-hsiao-site.pages.dev/","sameAs":["https://linkedin.com/in/shen-yu-data-marketing","https://public.tableau.com/app/profile/.60785155/vizzes","https://github.com/JonathanHsiao78"]}
 </script>
 </head>
-<body>
+<body><div class="progress" aria-hidden="true"></div>
 <main>
 <h1>蕭申渝 Shen-Yu Hsiao</h1>
 <p class="positioning">以數據證據與清晰判準，幫助健康與公共議題做出更好的決策。</p>

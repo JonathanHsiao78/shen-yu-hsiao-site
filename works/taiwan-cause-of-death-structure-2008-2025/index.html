@@ -36,9 +36,13 @@ th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;verti
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}::selection{background:#e8d9c8}footer{color:var(--muted);font-size:.9rem;margin-top:64px;border-top:1px solid var(--line);padding-top:24px}
 @media(max-width:560px){h1{font-size:1.55rem}main{padding-top:40px}}
-</style>
+@view-transition{navigation:auto}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;transform-origin:0 50%;transform:scaleX(0);animation:grow linear;animation-timeline:scroll()}
+@keyframes grow{to{transform:scaleX(1)}}
+img{max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.progress{display:none}}</style>
 </head>
-<body>
+<body><div class="progress" aria-hidden="true"></div>
 <main>
 <p class="meta" style="margin-bottom:24px"><a href="../../">← 首頁</a> · <a href="../../about/">關於</a></p>
 <article>
