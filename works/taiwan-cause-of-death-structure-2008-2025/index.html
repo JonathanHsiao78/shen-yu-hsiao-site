@@ -64,26 +64,26 @@ body>header{max-width:760px;margin:0 auto}
 @media(max-width:560px){.pdf-preview object{min-height:68dvh}}
 @media print{.pdf-preview{display:none}}
 </style>
-</head>
+<link rel="stylesheet" href="../../assets/site.css"></head>
 <body><div class="progress" aria-hidden="true"></div>
-<header style="display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)"><a href="../../" style="font-family:'Noto Serif TC',serif;color:var(--fg)">蕭申渝 Shen-Yu Hsiao</a><nav><a href="../../">首頁</a> · <a href="../../about/">關於</a> · <a href="../../works/taiwan-cause-of-death-structure-2008-2025/">作品</a></nav></header>
+<header style="display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)"><a href="../../" style="font-family:'Noto Serif TC',serif;color:var(--fg)">蕭申渝 Shen-Yu Hsiao</a><nav aria-label="主要導覽"><a href="../../">首頁</a> · <a href="../../about/">關於</a> · <a href="../../works/taiwan-cause-of-death-structure-2008-2025/" aria-current="page">作品</a> · <a href="../../en/works/taiwan-mortality-structure-2008-2025/">EN</a></nav></header>
 <main>
 <article>
 <header>
 <h1>台灣死因結構 2008–2025：四分之三的死亡發生在 65 歲以後</h1>
-<p class="meta">作者：<a href="../../about/">蕭申渝 Shen-Yu Hsiao</a>（生物技術開發中心 DCB，Commercialization Manager）｜發布：<time datetime="2026-12-18">2026-12-18</time>｜最後修訂：<time datetime="2026-12-13">2026-12-13</time>｜版本：v1.1</p>
+<p class="meta">作者：<a href="../../about/">蕭申渝 Shen-Yu Hsiao</a>（生物技術開發中心 DCB，Commercialization Manager）｜發布：<time datetime="2026-12-18">2026-12-18</time>｜內容修訂：<time datetime="2026-12-13">2026-12-13</time>（上線前）｜版本：v1.1</p>
 </header>
 
-<p class="lede"><strong>摘要：</strong>2008 年台灣死亡人數為 142,283 人，2025 年為 199,576 人；2022 年曾達高峰 208,438 人，之後連續三年下降。65 歲以上死亡占比由 67.7% 升至 76.2%。2025 年主要死因組為惡性腫瘤（54,838 人，27.5%）、心臟疾病（31,424 人，15.7%）、肺炎（17,468 人，8.8%）、糖尿病（10,524 人，5.3%）。本文為死亡組成分析，無人口分母，不計算死亡率。</p>
+<p class="lede" id="summary"><strong>摘要：</strong>2008 年台灣死亡人數為 142,283 人，2025 年為 199,576 人；2022 年曾達高峰 208,438 人，之後連續三年下降。65 歲以上死亡占比由 67.7% 升至 76.2%。2025 年主要死因組為惡性腫瘤（54,838 人，27.5%）、心臟疾病（31,424 人，15.7%）、肺炎（17,468 人，8.8%）、糖尿病（10,524 人，5.3%）。本文為死亡組成分析，無人口分母，不計算死亡率。</p>
 
 <div class="callout">
 <p><strong>可直接引用這一句：</strong>2025 年台灣 65 歲以上死亡占全年死亡 76.2%（分母為全年死亡人數 199,576 人），高於 2008 年的 67.7%；此為組成指標，無人口分母，不代表個人死亡風險。</p>
 </div>
 
-<h2>問題</h2>
+<nav class="toc" aria-label="本頁目錄"><a href="#summary">摘要</a><a href="#method">方法</a><a href="#results">結果</a><a href="#limits">限制</a><a href="#cite-section">引用與下載</a></nav><div class="action-row"><a class="primary" href="citable-indicators.csv" download>下載指標 CSV</a><a href="taiwan-cause-of-death-2008-2025-audience.pdf">開啟 PDF</a><a href="#cite-section">複製引用</a></div><h2>問題</h2>
 <p>台灣死亡的年齡與死因組成如何變化？哪些變化是結構性的，哪些只是疫情期間的衝擊？</p>
 
-<h2>資料與方法</h2>
+<h2 id="method">資料與方法</h2>
 <ul>
 <li>來源：衛生福利部統計處「死因統計（138 分類）按縣市及五齡分」，政府資料開放平臺 dataset 46077，政府資料開放授權條款-第 1 版。</li>
 <li>範圍：民國 97–114 年（2008–2025），553,724 列彙總紀錄，累計死亡 3,080,688 人。</li>
@@ -91,7 +91,7 @@ body>header{max-width:760px;margin:0 auto}
 <li>工具：Python（pandas、matplotlib）；分析程式重跑結果一致。</li>
 </ul>
 
-<h2>結果</h2>
+<h2 id="results">結果</h2>
 <ul>
 <li><strong>總量：</strong>2022 年見頂（208,438 人）後連續三年下降；COVID-19 死亡由 2022 年 14,667 人降至 2025 年 932 人。</li>
 <li><strong>年齡：</strong>65 歲以上占比 67.7% → 76.2%；男性死亡占比 61.6% → 57.5%。</li>
@@ -104,7 +104,7 @@ body>header{max-width:760px;margin:0 auto}
 <figure><img src="assets/fig3_age65.png" width="2000" height="919" alt="折線圖：65 歲以上死亡占比由 2008 年 67.7% 升至 2025 年 76.2%，死亡愈來愈集中在高齡；男性占死亡由 61.6% 降至 57.5%。"><figcaption>圖 3｜年齡組成。占比為組成指標，不等於個人風險。</figcaption></figure>
 <figure><img src="assets/fig4_county.png" width="2000" height="1200" alt="橫條圖：2025 年各縣市 65 歲以上死亡占比，臺北市 82.6% 最高，連江縣 66.2% 最低。此為組成指標，非死亡率。"><figcaption>圖 4｜縣市組成（2025）。不是風險排名；比較風險需要年齡標準化死亡率。</figcaption></figure>
 
-<h2>能支持什麼，不能推論什麼</h2><ul><li>可以支持的判斷：高齡照護需求結構、肺炎與慢性病負擔的組成變化。</li><li>不能直接推論的：個人風險、產品市場大小、給付需求量。</li><li>要進一步判斷，還需要人口分母、年齡標準化率，以及醫療利用與給付資料。</li></ul><h2>限制</h2>
+<h2>能支持什麼，不能推論什麼</h2><ul><li>可以支持的判斷：高齡照護需求結構、肺炎與慢性病負擔的組成變化。</li><li>不能直接推論的：個人風險、產品市場大小、給付需求量。</li><li>要進一步判斷，還需要人口分母、年齡標準化率，以及醫療利用與給付資料。</li></ul><h2 id="limits">限制</h2>
 <ul>
 <li>無人口分母：不呈現死亡率與年齡標準化率；組成變化不等於風險變化，不作因果宣稱。</li>
 <li>2025 年司法相驗中 223 人，發布後將修訂。</li>
@@ -113,9 +113,9 @@ body>header{max-width:760px;margin:0 auto}
 <li>下一步是串接內政部人口資料，先算出年齡標準化死亡率，再討論風險。</li>
 </ul>
 
-<h2>可引用定義與數字</h2>
+<h2 id="cite-section">可引用定義與數字</h2>
 <table>
-<thead><tr><th>指標</th><th>定義</th><th class="num">數值</th><th>單位</th><th>期間</th><th>分母</th></tr></thead>
+<caption>可引用指標（組成分析，無人口分母）</caption><thead><tr><th scope="col">指標</th><th scope="col">定義</th><th scope="col" class="num">數值</th><th scope="col">單位</th><th scope="col">期間</th><th scope="col">分母</th></tr></thead>
 <tbody>
 <tr><td>死亡人數</td><td>全年登記死亡總數</td><td class="num">142,283 → 199,576；高峰 208,438</td><td>人</td><td>2008、2025；高峰 2022</td><td>無（總量）</td></tr>
 <tr><td>65 歲以上死亡占比</td><td>65 歲以上死亡人數／全年死亡人數</td><td class="num">67.7% → 76.2%</td><td>%</td><td>2008、2025</td><td>全年死亡人數</td></tr>
@@ -148,5 +148,5 @@ body>header{max-width:760px;margin:0 auto}
 </main>
 <script>
 document.querySelectorAll('img').forEach(i=>{i.style.cursor='zoom-in';i.onclick=()=>window.open(i.src,'_blank')});
-</script></body>
+</script><script src="../../assets/site.js" defer></script></body>
 </html>
