@@ -13,6 +13,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .sound-control button[aria-pressed="true"]{background:var(--accent);color:#111;border-color:var(--accent)}
 .sound-control input[type=range]{width:84px;accent-color:var(--accent)}
 .sound-control label{display:flex;align-items:center;gap:6px}
+.sound-control.is-off{padding:6px 8px;opacity:.82}
+.sound-control label[hidden]{display:none}
 @media(max-width:560px){.sound-control{right:10px;bottom:10px;padding:6px 10px}.sound-control input[type=range]{width:60px}main{padding:40px 20px}}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
