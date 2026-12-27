@@ -45,3 +45,8 @@ main p a,main li a{text-decoration:underline;text-underline-offset:3px}
 main .cta,main .action-row a,main .toc a{text-decoration:none}
 .cover-note{color:var(--muted);font-size:.82rem;margin:6px 0 0}
 @media(max-width:560px){.cover{aspect-ratio:16/7!important}}
+
+/* P1 batch 2026-12-27: work card + mobile table hint */
+.work-card{border-top:1px solid var(--line);padding-top:20px;margin-top:28px}
+.table-hint{display:none;color:var(--muted);font-size:.85rem;margin:8px 0 0}
+@media(max-width:640px){.table-hint{display:block}}
