@@ -105,14 +105,15 @@ body>header{max-width:760px;margin:0 auto}
 <li><strong>縣市（組成，非風險）：</strong>2025 年死亡人數最高為新北市 29,658 人；65 歲以上占比最高為臺北市 82.6%。</li>
 </ul>
 
-<figure><img src="assets/fig1_total.png" width="2000" height="919" alt="折線圖：台灣死亡人數由 2008 年 142,283 人升至 2022 年高峰 208,438 人，之後連續三年下降，2025 年為 199,576 人。"><figcaption>圖 1｜死亡總數 2008–2025。2022 年見頂後連續三年下降；總量變化不能全歸給單一死因。</figcaption></figure>
-<figure><img src="assets/fig2_groups.png" width="2000" height="919" alt="圖：2025 年惡性腫瘤死亡 54,838 人、占 27.5%，心臟疾病 31,424 人、占 15.7%；肺炎 17,468 人是最大單一死因分類。COVID-19 由 2022 年 14,667 人降至 2025 年 932 人。"><figcaption>圖 2｜主要死因組。肺炎居單一分類之首。</figcaption></figure>
-<figure><img src="assets/fig3_age65.png" width="2000" height="919" alt="折線圖：65 歲以上死亡占比由 2008 年 67.7% 升至 2025 年 76.2%，死亡愈來愈集中在高齡；男性占死亡由 61.6% 降至 57.5%。"><figcaption>圖 3｜年齡組成。占比為組成指標，不等於個人風險。</figcaption></figure>
-<figure><img src="assets/fig4_county.png" width="2000" height="1200" alt="橫條圖：2025 年各縣市 65 歲以上死亡占比，臺北市 82.6% 最高，連江縣 66.2% 最低。此為組成指標，非死亡率。"><figcaption>圖 4｜縣市組成（2025）。不是風險排名；比較風險需要年齡標準化死亡率。</figcaption></figure>
+<figure><img src="assets/fig1_total.webp" loading="lazy" width="2000" height="919" alt="折線圖：台灣死亡人數由 2008 年 142,283 人升至 2022 年高峰 208,438 人，之後連續三年下降，2025 年為 199,576 人。"><figcaption>圖 1｜死亡總數 2008–2025。2022 年見頂後連續三年下降；總量變化不能全歸給單一死因。</figcaption></figure>
+<figure><img src="assets/fig2_groups.webp" loading="lazy" width="2000" height="919" alt="圖：2025 年惡性腫瘤死亡 54,838 人、占 27.5%，心臟疾病 31,424 人、占 15.7%；肺炎 17,468 人是最大單一死因分類。COVID-19 由 2022 年 14,667 人降至 2025 年 932 人。"><figcaption>圖 2｜主要死因組。肺炎居單一分類之首。</figcaption></figure>
+<figure><img src="assets/fig3_age65.webp" loading="lazy" width="2000" height="919" alt="折線圖：65 歲以上死亡占比由 2008 年 67.7% 升至 2025 年 76.2%，死亡愈來愈集中在高齡；男性占死亡由 61.6% 降至 57.5%。"><figcaption>圖 3｜年齡組成。占比為組成指標，不等於個人風險。</figcaption></figure>
+<figure><img src="assets/fig4_county.webp" loading="lazy" width="2000" height="1200" alt="橫條圖：2025 年各縣市 65 歲以上死亡占比，臺北市 82.6% 最高，連江縣 66.2% 最低。此為組成指標，非死亡率。"><figcaption>圖 4｜縣市組成（2025）。不是風險排名；比較風險需要年齡標準化死亡率。</figcaption></figure>
 
 <h2>互動版（Tableau）</h2>
 <p>同一組指標的互動故事版：五個故事點依序看趨勢、高齡結構、死因組成、COVID 回落與判讀限制。組成分析，無人口分母，不呈現死亡率。</p>
-<div class="tableau-embed"><iframe src="https://public.tableau.com/views/20082025_17980378857620/1?:showVizHome=no&amp;:embed=true" title="台灣死因結構 2008–2025 Tableau 互動故事" loading="lazy" allowfullscreen></iframe></div>
+<div class="tableau-embed"><button type="button" id="tableau-load" style="display:block;width:100%;padding:28px 16px;background:transparent;border:1px solid var(--line);color:var(--fg);font:inherit;cursor:pointer">載入 Tableau 互動版（點擊後連線至 Tableau Public）</button></div>
+<script>document.getElementById('tableau-load').addEventListener('click',function(){var i=document.createElement('iframe');i.src='https://public.tableau.com/views/20082025_17980378857620/1?:showVizHome=no&:embed=true';i.title='台灣死因結構 2008–2025 Tableau 互動故事';i.allowFullscreen=true;this.replaceWith(i);});</script>
 <p>無法載入互動版時，可<a href="https://public.tableau.com/app/profile/.60785155/viz/20082025_17980378857620/1">在 Tableau Public 開啟</a>。</p>
 
 <h2>能支持什麼，不能推論什麼</h2><ul><li>可以支持的判斷：高齡照護需求結構、肺炎與慢性病負擔的組成變化。</li><li>不能直接推論的：個人風險、產品市場大小、給付需求量。</li><li>要進一步判斷，還需要人口分母、年齡標準化率，以及醫療利用與給付資料。</li></ul><h2 id="limits">限制</h2>
