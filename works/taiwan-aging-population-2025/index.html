@@ -41,7 +41,10 @@
   footer{margin-top:26px;color:var(--muted);font-size:12.5px;line-height:1.8;border-top:1px solid var(--line);padding-top:14px}
   @media (max-width:720px){.wrap{flex-direction:column}aside{flex:none;width:100%}
     .label{font-size:13.5px}h1{font-size:22px}}
-a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}nav a{color:var(--ink)}
+  tr[data-name]:focus{outline:2px solid var(--gold);outline-offset:-2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  @media print{header,nav{display:none}body{background:#fff;color:#111}.panel,table{break-inside:avoid}}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}nav a{color:var(--ink)}.label.c2,.label.c3,.label.c4{fill:#122016;stroke:rgba(230,240,225,.4)}footer h2{font-size:1.05rem;color:var(--gold);margin:26px 0 6px;letter-spacing:.08em}
 </style>
 <meta name="description" content="2025 年底臺灣 65 歲以上戶籍人口占 20.06%，跨過超高齡社會門檻；22 縣市中 14 個超過 20%，最高臺北市 24.18%，最低新竹縣 15.08%。內政部戶政司村里單一年齡人口逐村里彙總，附可引用 CSV。">
 <meta name="author" content="蕭申渝 Shen-Yu Hsiao">
@@ -101,25 +104,25 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}nav a
 <path class="county" data-name="新竹市" data-value="16.16" data-total="455740" data-age65="73630" tabindex="0" role="button" aria-label="新竹市，65 歲以上占比 16.16%" fill="#454b52" d="M259.9,101.3L260.9,102.2L261.3,102.0L261.5,102.3L261.9,102.1L262.5,102.5L263.5,102.2L265.1,100.8L266.5,104.2L266.1,104.9L267.7,105.5L268.7,105.1L269.5,105.8L270.0,105.1L269.9,102.8L270.5,103.0L270.6,102.7L270.2,102.3L270.9,100.4L271.5,100.1L272.5,100.4L273.1,100.0L273.0,99.3L273.7,99.0L274.0,98.3L274.6,98.1L275.0,96.6L276.5,96.9L276.9,96.2L277.9,96.1L277.3,94.8L278.3,94.5L278.6,93.9L281.9,95.6L283.1,98.1L284.1,97.9L284.9,97.2L285.0,96.7L284.5,96.4L284.6,95.4L284.2,95.2L284.4,94.5L283.9,94.2L284.1,93.6L283.4,93.2L283.7,93.0L283.6,92.4L283.0,91.6L283.4,91.3L282.6,89.3L280.4,87.2L279.8,86.7L277.8,86.1L277.4,85.4L276.8,85.1L275.7,85.3L274.6,84.8L272.9,84.7L271.0,83.4L270.3,81.8L269.6,81.4L267.9,81.0L266.5,81.3L266.0,81.1L266.6,82.0L266.4,83.4L264.4,86.3L262.7,91.9L262.8,95.9L263.2,96.5L263.4,96.1L263.6,96.7L260.4,100.6Z"><title>新竹市 16.16%</title></path>
 <path class="county" data-name="新竹縣" data-value="15.08" data-total="597235" data-age65="90080" tabindex="0" role="button" aria-label="新竹縣，65 歲以上占比 15.08%" fill="#454b52" d="M330.2,153.1L331.2,150.4L332.2,149.1L333.1,148.5L333.1,147.8L333.8,147.2L334.3,145.9L334.9,145.5L336.6,145.2L337.6,143.7L338.8,143.0L339.1,141.1L340.7,141.0L340.9,139.9L341.5,139.7L341.8,138.8L342.9,138.5L343.5,137.7L342.8,135.9L343.1,134.4L342.4,133.1L343.4,132.0L343.9,130.8L345.1,130.1L345.2,129.8L343.7,126.8L342.4,127.6L341.3,127.7L338.9,126.5L338.8,125.9L337.4,124.8L337.5,124.0L336.7,122.3L337.4,121.8L337.9,119.8L336.6,119.5L336.2,118.2L335.7,117.8L335.8,113.5L335.5,113.8L335.0,113.5L334.6,113.8L334.3,113.3L333.6,113.7L333.4,111.4L332.0,109.4L330.2,108.3L329.4,108.3L328.0,109.2L327.3,108.8L328.5,104.5L328.2,103.4L327.1,102.6L327.0,102.0L327.5,100.7L328.2,99.9L328.5,98.3L327.4,96.8L326.3,96.8L326.1,96.2L324.8,95.7L323.7,95.6L322.8,94.9L322.7,94.4L321.0,93.7L320.7,93.1L321.2,92.2L320.9,91.6L319.7,91.6L318.9,91.0L314.7,90.0L314.6,88.5L313.8,88.4L312.2,89.2L312.0,88.6L312.3,88.2L311.6,87.4L311.3,87.9L309.7,86.6L307.3,85.7L307.7,84.9L305.0,83.8L304.2,82.8L303.5,82.8L304.6,81.3L304.6,80.7L305.3,80.1L304.5,77.5L304.8,77.5L304.8,77.0L304.4,76.4L302.6,76.5L301.7,76.1L301.2,76.9L300.0,76.4L298.8,76.4L296.8,75.5L297.3,74.6L297.0,73.5L294.2,74.2L293.0,73.3L291.0,73.2L290.5,72.5L288.9,72.1L289.4,69.5L288.9,67.7L289.0,66.6L288.5,66.8L287.7,66.3L287.1,65.5L286.2,65.5L285.8,65.0L284.6,65.4L284.3,65.2L283.9,66.0L282.8,66.0L280.9,65.0L280.2,66.1L279.6,65.9L278.8,66.3L278.6,67.0L277.7,66.3L276.9,66.1L274.9,68.1L273.2,72.6L272.2,73.9L270.7,77.9L269.2,79.8L268.3,80.1L267.9,81.0L270.3,81.8L271.0,83.4L272.9,84.7L274.6,84.8L275.7,85.3L276.8,85.1L277.4,85.4L277.8,86.1L279.8,86.7L281.1,87.7L282.6,89.3L283.4,91.3L283.0,91.6L283.6,92.4L283.7,93.0L283.4,93.2L284.1,93.6L283.9,94.2L284.4,94.5L284.4,96.0L285.1,96.9L284.1,97.9L283.1,98.1L281.9,95.6L278.6,93.9L278.3,94.5L277.3,94.8L277.9,96.1L276.9,96.2L276.5,96.9L275.0,96.6L274.6,98.1L274.0,98.3L273.7,99.0L273.0,99.3L273.1,100.0L272.5,100.4L271.5,100.1L270.9,100.4L270.2,102.3L270.6,102.7L270.5,103.0L269.9,102.8L270.0,105.1L269.5,105.8L270.5,106.7L271.8,106.0L272.3,107.3L273.3,106.8L274.0,106.0L274.4,106.3L275.3,105.8L275.6,105.9L276.1,106.9L275.3,107.4L275.6,108.6L274.4,109.5L274.2,110.1L274.5,110.4L274.1,110.9L275.6,110.5L275.9,110.7L276.2,111.8L276.0,112.3L276.9,112.9L277.1,113.7L277.7,114.3L278.0,114.5L278.3,114.2L278.3,114.9L278.9,115.1L279.3,115.9L281.4,115.7L281.1,117.7L282.0,118.3L283.8,118.3L283.8,119.1L284.4,119.7L286.0,120.3L286.2,120.7L286.6,120.7L288.0,122.4L287.9,122.8L289.7,121.7L290.6,122.9L291.6,123.3L291.8,124.8L292.7,125.3L292.9,127.2L292.4,127.5L292.2,128.3L291.7,128.8L291.0,131.8L289.7,132.9L289.5,132.4L289.0,132.3L289.0,132.8L291.4,134.3L291.8,135.2L292.6,135.8L292.1,136.9L292.2,137.9L290.4,138.9L290.8,141.3L290.6,141.7L291.2,142.3L291.2,143.2L293.4,142.7L294.1,143.3L295.3,143.5L297.1,142.7L298.4,141.4L299.4,141.1L300.4,141.7L301.5,141.7L302.8,140.8L303.7,141.8L304.4,141.7L305.5,142.3L306.7,142.4L308.0,141.6L308.8,141.5L309.4,142.0L310.8,141.7L312.0,140.7L313.0,140.9L314.2,140.2L314.3,141.2L315.3,141.7L314.5,143.2L316.1,144.2L316.4,144.9L317.0,145.0L317.0,145.7L318.4,146.8L318.6,148.1L319.3,148.8L320.8,149.3L320.8,150.3L321.5,150.7L321.2,151.3L321.3,152.6L320.9,153.2L321.1,155.2L322.7,155.5L322.9,155.1L326.2,154.9L327.1,154.5L328.3,154.6L330.0,153.4Z"><title>新竹縣 15.08%</title></path>
 <path class="county" data-name="屏東縣" data-value="21.84" data-total="782256" data-age65="170879" tabindex="0" role="button" aria-label="屏東縣，65 歲以上占比 21.84%" fill="#82b08c" d="M179.7,516.9L177.7,517.6L176.7,518.5L177.0,519.7L176.6,520.6L175.5,521.6L175.6,522.6L176.5,522.8L177.0,522.6L179.2,520.5L181.0,519.3L181.1,517.9L180.0,517.1ZM258.0,432.1L257.2,431.0L257.3,430.6L256.2,429.6L255.2,430.6L254.6,430.2L253.6,428.4L253.0,428.1L251.6,428.0L250.7,428.7L250.2,428.8L249.9,429.6L247.8,430.7L246.6,430.5L246.3,431.2L246.5,432.4L245.4,432.6L244.2,433.5L243.5,433.0L242.8,431.8L241.9,431.0L241.6,429.7L240.5,428.4L239.5,428.1L238.4,426.8L236.6,426.3L235.6,425.5L234.9,425.3L232.3,425.5L230.3,427.6L230.1,428.3L228.2,428.6L227.8,429.6L227.1,429.7L226.5,429.3L225.3,429.2L224.9,428.0L224.8,425.7L224.3,425.3L223.7,426.1L223.3,426.1L222.7,424.7L218.8,426.4L217.9,426.2L216.4,426.8L211.5,431.1L209.6,433.4L208.1,434.5L205.3,434.4L204.4,434.1L204.3,433.8L201.9,434.0L201.0,434.5L199.9,434.0L199.0,434.0L198.2,433.0L197.9,433.3L195.6,432.8L195.2,433.1L194.4,434.1L194.4,435.1L193.6,439.4L192.5,442.0L192.0,444.5L192.2,452.9L191.7,456.2L190.9,459.0L190.0,459.7L189.6,460.7L189.6,461.6L189.0,463.7L188.9,468.8L188.6,471.3L189.2,473.1L190.5,474.6L190.7,476.8L189.9,481.4L189.0,483.5L188.0,484.2L187.1,486.9L186.8,489.2L187.2,492.1L187.0,497.3L188.4,497.4L188.9,498.9L189.3,498.9L192.5,502.4L200.5,507.2L202.0,507.3L202.0,507.8L207.1,510.7L212.9,514.7L215.1,517.1L216.2,519.8L220.4,523.8L222.1,526.6L222.1,528.4L223.6,532.4L223.2,534.6L223.4,535.3L224.6,536.1L224.6,536.8L225.9,537.5L226.8,538.5L227.1,539.2L226.9,539.9L227.6,540.4L228.9,542.5L229.1,543.8L228.8,544.8L229.7,546.7L229.9,548.7L230.3,549.1L230.6,550.2L230.5,551.8L231.3,553.4L231.0,555.1L231.7,556.0L231.7,556.6L232.8,557.8L232.9,559.0L233.4,559.8L233.3,560.3L233.9,561.0L234.0,563.0L233.7,563.4L231.5,564.2L231.2,564.8L231.9,565.6L232.2,566.9L232.2,569.2L230.9,569.6L230.4,570.8L230.4,571.7L230.8,572.1L230.3,572.0L229.2,573.5L228.8,574.8L230.2,577.9L230.3,578.8L231.4,579.9L232.0,580.2L232.4,581.4L232.9,581.8L233.6,583.0L233.7,584.3L233.1,585.6L233.0,590.8L234.0,590.6L234.4,591.0L234.4,592.0L235.6,593.4L237.7,593.3L237.8,592.0L238.4,591.6L238.4,591.1L238.9,591.2L238.6,589.3L239.1,589.4L239.1,588.1L239.8,587.9L240.1,587.3L239.9,587.4L239.9,587.1L240.2,586.9L241.8,586.4L242.8,587.7L243.8,588.1L244.7,589.1L246.5,589.2L247.3,590.2L247.7,590.2L247.9,589.8L249.6,590.9L251.1,590.7L252.6,592.4L253.2,593.7L254.9,594.3L255.0,596.1L255.7,597.4L257.0,597.5L258.0,597.1L258.3,596.3L257.5,595.2L257.6,593.7L256.4,591.7L255.4,590.8L254.4,588.4L254.2,586.3L254.7,584.8L254.6,582.7L255.0,581.5L257.4,580.9L259.7,579.5L260.3,578.3L260.1,577.4L261.6,576.4L261.9,574.8L263.8,573.5L262.7,570.8L262.5,567.4L262.7,563.8L263.5,562.8L263.5,561.7L264.0,560.8L262.5,560.1L261.5,556.8L261.7,556.0L263.2,554.6L263.2,554.1L262.5,553.0L262.7,552.1L262.4,550.9L262.8,549.1L262.2,545.2L263.1,543.8L262.7,540.8L263.6,538.4L263.1,536.3L261.1,537.3L260.5,538.3L259.6,538.4L258.3,539.2L257.6,539.0L257.9,538.4L257.0,537.2L255.7,536.7L254.8,536.9L253.1,536.4L251.7,534.5L250.0,533.3L247.4,534.4L247.2,534.2L247.5,533.0L247.0,532.6L246.9,532.1L247.2,531.0L248.6,530.9L248.5,529.7L246.5,529.4L245.9,528.1L244.6,527.8L243.9,527.2L244.0,525.4L245.5,525.3L246.4,524.7L247.0,523.9L246.5,522.8L246.3,520.7L245.1,518.9L243.5,518.3L242.2,518.5L241.7,517.8L241.6,516.6L239.9,516.3L238.4,515.1L239.3,514.1L239.3,512.9L239.6,512.2L240.5,511.5L239.8,510.7L240.1,510.0L240.7,509.8L240.0,508.5L240.8,508.6L241.9,507.9L243.3,508.2L243.6,507.8L244.4,507.8L245.9,506.4L244.8,503.6L243.6,501.9L243.7,500.6L242.0,500.2L240.8,499.2L240.4,499.4L239.7,499.1L240.2,497.0L239.6,495.6L240.7,495.1L240.9,494.0L241.7,493.5L241.8,492.8L241.6,491.8L240.1,490.0L239.5,486.0L237.8,482.6L238.2,480.0L239.3,479.4L239.4,478.2L238.9,476.3L240.3,474.5L240.0,472.4L240.3,471.6L241.3,470.0L241.4,469.3L242.4,468.2L245.4,463.5L245.4,461.9L246.3,460.7L245.5,458.3L245.9,458.2L247.3,459.0L249.1,459.1L249.5,458.5L250.7,458.7L250.8,457.8L252.2,457.5L253.5,457.6L254.1,455.9L254.6,455.7L254.5,455.3L255.5,454.1L256.5,454.0L257.1,454.7L257.5,454.2L261.0,454.2L262.4,452.0L262.8,450.6L263.0,447.4L262.9,446.2L262.5,446.0L262.7,445.4L263.8,445.0L264.2,444.2L264.4,442.6L264.0,441.8L264.3,439.7L263.9,438.9L262.3,437.6L260.7,437.1L260.1,437.3L258.7,436.7L258.1,435.3L257.6,434.9L258.2,433.4L258.0,432.3Z"><title>屏東縣 21.84%</title></path>
-<text class="label" x="383.4" y="136.4" text-anchor="middle">宜蘭</text>
-<text class="label" x="191.1" y="236.2" text-anchor="middle">彰化</text>
-<text class="label" x="276.9" y="257.7" text-anchor="middle">南投</text>
-<text class="label" x="180.6" y="284.1" text-anchor="middle">雲林</text>
-<line class="leader" x1="393.3" y1="34.9" x2="406.5" y2="25.9"/><text class="label" x="409.3" y="28.9" text-anchor="start">基隆</text>
-<line class="leader" x1="367.2" y1="41.0" x2="378.7" y2="42.0"/><text class="label" x="381.2" y="45.0" text-anchor="start">臺北</text>
-<text class="label" x="373.2" y="55.7" text-anchor="middle">新北</text>
-<text class="label" x="262.6" y="188.6" text-anchor="middle">臺中</text>
-<text class="label" x="171.4" y="378.2" text-anchor="middle">臺南</text>
-<text class="label" x="320.6" y="72.5" text-anchor="middle">桃園</text>
-<text class="label" x="267.4" y="145.7" text-anchor="middle">苗栗</text>
-<line class="leader" x1="191.4" y1="320.7" x2="184.0" y2="320.7"/><text class="label" x="182.4" y="323.7" text-anchor="end">嘉義市</text>
-<text class="label" x="202.6" y="326.1" text-anchor="middle">嘉義縣</text>
-<text class="label" x="218.3" y="405.4" text-anchor="middle">高雄</text>
-<text class="label" x="285.1" y="426.6" text-anchor="middle">臺東</text>
-<text class="label" x="340.2" y="273.3" text-anchor="middle">花蓮</text>
-<text class="label" x="263.2" y="94.8" text-anchor="end">新竹市</text>
-<text class="label" x="305.7" y="111.3" text-anchor="middle">新竹縣</text>
-<text class="label" x="227.8" y="495.0" text-anchor="middle">屏東</text>
+<text class="label c3" x="383.4" y="136.4" text-anchor="middle">宜蘭</text>
+<text class="label c3" x="191.1" y="236.2" text-anchor="middle">彰化</text>
+<text class="label c4" x="276.9" y="257.7" text-anchor="middle">南投</text>
+<text class="label c3" x="180.6" y="284.1" text-anchor="middle">雲林</text>
+<line class="leader" x1="393.3" y1="34.9" x2="406.5" y2="25.9"/><text class="label c4" x="409.3" y="28.9" text-anchor="start">基隆</text>
+<line class="leader" x1="367.2" y1="41.0" x2="378.7" y2="42.0"/><text class="label c4" x="381.2" y="45.0" text-anchor="start">臺北</text>
+<text class="label c2" x="373.2" y="55.7" text-anchor="middle">新北</text>
+<text class="label c1" x="262.6" y="188.6" text-anchor="middle">臺中</text>
+<text class="label c3" x="171.4" y="378.2" text-anchor="middle">臺南</text>
+<text class="label c0" x="320.6" y="72.5" text-anchor="middle">桃園</text>
+<text class="label c3" x="267.4" y="145.7" text-anchor="middle">苗栗</text>
+<line class="leader" x1="191.4" y1="320.7" x2="184.0" y2="320.7"/><text class="label c2" x="182.4" y="323.7" text-anchor="end">嘉義市</text>
+<text class="label c4" x="202.6" y="326.1" text-anchor="middle">嘉義縣</text>
+<text class="label c3" x="218.3" y="405.4" text-anchor="middle">高雄</text>
+<text class="label c3" x="285.1" y="426.6" text-anchor="middle">臺東</text>
+<text class="label c3" x="340.2" y="273.3" text-anchor="middle">花蓮</text>
+<text class="label c0" x="263.2" y="94.8" text-anchor="end">新竹市</text>
+<text class="label c0" x="305.7" y="111.3" text-anchor="middle">新竹縣</text>
+<text class="label c3" x="227.8" y="495.0" text-anchor="middle">屏東</text>
       </svg>
       <div class="legend"><span class="sw"><i style="background:#454b52"></i><17%</span><span class="sw"><i style="background:#4e6d5a"></i>17–<19%</span><span class="sw"><i style="background:#639173"></i>19–<20%</span><span class="sw"><i style="background:#82b08c"></i>20–<22%</span><span class="sw"><i style="background:#b5d9ae"></i>22% 以上</span></div>
     </div>
@@ -132,36 +135,36 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}nav a
       </div>
       <table>
         <caption>65 歲以上占比排序，2025 年底（點列同步地圖）</caption>
-<tr data-name="臺北市"><td>臺北市</td><td class="num">24.18%</td></tr>
-<tr data-name="嘉義縣"><td>嘉義縣</td><td class="num">24.11%</td></tr>
-<tr data-name="南投縣"><td>南投縣</td><td class="num">22.66%</td></tr>
-<tr data-name="基隆市"><td>基隆市</td><td class="num">22.28%</td></tr>
-<tr data-name="屏東縣"><td>屏東縣</td><td class="num">21.84%</td></tr>
-<tr data-name="雲林縣"><td>雲林縣</td><td class="num">21.76%</td></tr>
-<tr data-name="花蓮縣"><td>花蓮縣</td><td class="num">21.52%</td></tr>
-<tr data-name="澎湖縣"><td>澎湖縣</td><td class="num">21.03%</td></tr>
-<tr data-name="臺東縣"><td>臺東縣</td><td class="num">20.93%</td></tr>
-<tr data-name="高雄市"><td>高雄市</td><td class="num">20.79%</td></tr>
-<tr data-name="宜蘭縣"><td>宜蘭縣</td><td class="num">20.77%</td></tr>
-<tr data-name="臺南市"><td>臺南市</td><td class="num">20.48%</td></tr>
-<tr data-name="彰化縣"><td>彰化縣</td><td class="num">20.37%</td></tr>
-<tr data-name="苗栗縣"><td>苗栗縣</td><td class="num">20.23%</td></tr>
-<tr data-name="新北市"><td>新北市</td><td class="num">19.95%</td></tr>
-<tr data-name="嘉義市"><td>嘉義市</td><td class="num">19.90%</td></tr>
-<tr data-name="金門縣"><td>金門縣</td><td class="num">19.69%</td></tr>
-<tr data-name="臺中市"><td>臺中市</td><td class="num">17.40%</td></tr>
-<tr data-name="連江縣"><td>連江縣</td><td class="num">17.14%</td></tr>
-<tr data-name="桃園市"><td>桃園市</td><td class="num">16.72%</td></tr>
-<tr data-name="新竹市"><td>新竹市</td><td class="num">16.16%</td></tr>
-<tr data-name="新竹縣"><td>新竹縣</td><td class="num">15.08%</td></tr>
+<tr data-name="臺北市" tabindex="0" role="button" aria-label="臺北市，65 歲以上占比 24.18%"><td>臺北市</td><td class="num">24.18%</td></tr>
+<tr data-name="嘉義縣" tabindex="0" role="button" aria-label="嘉義縣，65 歲以上占比 24.11%"><td>嘉義縣</td><td class="num">24.11%</td></tr>
+<tr data-name="南投縣" tabindex="0" role="button" aria-label="南投縣，65 歲以上占比 22.66%"><td>南投縣</td><td class="num">22.66%</td></tr>
+<tr data-name="基隆市" tabindex="0" role="button" aria-label="基隆市，65 歲以上占比 22.28%"><td>基隆市</td><td class="num">22.28%</td></tr>
+<tr data-name="屏東縣" tabindex="0" role="button" aria-label="屏東縣，65 歲以上占比 21.84%"><td>屏東縣</td><td class="num">21.84%</td></tr>
+<tr data-name="雲林縣" tabindex="0" role="button" aria-label="雲林縣，65 歲以上占比 21.76%"><td>雲林縣</td><td class="num">21.76%</td></tr>
+<tr data-name="花蓮縣" tabindex="0" role="button" aria-label="花蓮縣，65 歲以上占比 21.52%"><td>花蓮縣</td><td class="num">21.52%</td></tr>
+<tr data-name="澎湖縣" tabindex="0" role="button" aria-label="澎湖縣，65 歲以上占比 21.03%"><td>澎湖縣</td><td class="num">21.03%</td></tr>
+<tr data-name="臺東縣" tabindex="0" role="button" aria-label="臺東縣，65 歲以上占比 20.93%"><td>臺東縣</td><td class="num">20.93%</td></tr>
+<tr data-name="高雄市" tabindex="0" role="button" aria-label="高雄市，65 歲以上占比 20.79%"><td>高雄市</td><td class="num">20.79%</td></tr>
+<tr data-name="宜蘭縣" tabindex="0" role="button" aria-label="宜蘭縣，65 歲以上占比 20.77%"><td>宜蘭縣</td><td class="num">20.77%</td></tr>
+<tr data-name="臺南市" tabindex="0" role="button" aria-label="臺南市，65 歲以上占比 20.48%"><td>臺南市</td><td class="num">20.48%</td></tr>
+<tr data-name="彰化縣" tabindex="0" role="button" aria-label="彰化縣，65 歲以上占比 20.37%"><td>彰化縣</td><td class="num">20.37%</td></tr>
+<tr data-name="苗栗縣" tabindex="0" role="button" aria-label="苗栗縣，65 歲以上占比 20.23%"><td>苗栗縣</td><td class="num">20.23%</td></tr>
+<tr data-name="新北市" tabindex="0" role="button" aria-label="新北市，65 歲以上占比 19.95%"><td>新北市</td><td class="num">19.95%</td></tr>
+<tr data-name="嘉義市" tabindex="0" role="button" aria-label="嘉義市，65 歲以上占比 19.90%"><td>嘉義市</td><td class="num">19.90%</td></tr>
+<tr data-name="金門縣" tabindex="0" role="button" aria-label="金門縣，65 歲以上占比 19.69%"><td>金門縣</td><td class="num">19.69%</td></tr>
+<tr data-name="臺中市" tabindex="0" role="button" aria-label="臺中市，65 歲以上占比 17.40%"><td>臺中市</td><td class="num">17.40%</td></tr>
+<tr data-name="連江縣" tabindex="0" role="button" aria-label="連江縣，65 歲以上占比 17.14%"><td>連江縣</td><td class="num">17.14%</td></tr>
+<tr data-name="桃園市" tabindex="0" role="button" aria-label="桃園市，65 歲以上占比 16.72%"><td>桃園市</td><td class="num">16.72%</td></tr>
+<tr data-name="新竹市" tabindex="0" role="button" aria-label="新竹市，65 歲以上占比 16.16%"><td>新竹市</td><td class="num">16.16%</td></tr>
+<tr data-name="新竹縣" tabindex="0" role="button" aria-label="新竹縣，65 歲以上占比 15.08%"><td>新竹縣</td><td class="num">15.08%</td></tr>
       </table>
     </aside>
   </div>
   <footer>
-    <p><strong>主張：</strong>臺灣已跨過超高齡社會門檻，但老化的地理分布並不均勻——科技走廊縣市仍在 17% 以下，臺北市與嘉義縣已接近四分之一。談高齡照護、勞動力或市場時，先分縣市看，不要只用全國平均。</p>
-    <p><strong>證據：</strong>指標為 65 歲以上戶籍人口 ÷ 戶籍總人口 × 100%（2025 年 12 月底）。資料：內政部戶政司「村里戶數、單一年齡人口」（<a href="https://data.gov.tw/dataset/77132">政府資料開放平臺 dataset 77132</a>，ODRP014），逐村里彙總至縣市；全國 4,673,155 ÷ 23,299,132 = 20.06%，與戶政司公布值一致。22 縣市數值可下載 <a href="aging-by-county-2025.csv">可引用指標 CSV</a>。</p>
-    <p><strong>限制：</strong>戶籍人口不等於實際居住人口；占比同時受老年人口增減、年輕人口遷移與出生變化影響，不直接代表照護需求、醫療可近性或退休適合度。界線為內政部「直轄市、縣市界線」經 taiwan-atlas（MIT）複合投影，澎湖、金門、連江、烏坵以 inset 呈現，非實際相對位置與比例。</p>
-    <p><strong>引用：</strong>蕭申渝（2026）。每五個人，就有一位 65 歲以上：臺灣 22 縣市高齡人口占比（2025 年底）。https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-population-2025/</p>
+    <h2>主張</h2><p>臺灣已跨過超高齡社會門檻，但老化的地理分布並不均勻——科技走廊縣市仍在 17% 以下，臺北市與嘉義縣已接近四分之一。談高齡照護、勞動力或市場時，先分縣市看，不要只用全國平均。</p>
+    <h2>證據</h2><p>指標為 65 歲以上戶籍人口 ÷ 戶籍總人口 × 100%（2025 年 12 月底）。資料：內政部戶政司「村里戶數、單一年齡人口」（<a href="https://data.gov.tw/dataset/77132">政府資料開放平臺 dataset 77132</a>，ODRP014），逐村里彙總至縣市；全國 4,673,155 ÷ 23,299,132 = 20.06%，與戶政司公布值一致。22 縣市數值可下載 <a href="aging-by-county-2025.csv">可引用指標 CSV</a>。</p>
+    <h2>限制</h2><p>戶籍人口不等於實際居住人口；占比同時受老年人口增減、年輕人口遷移與出生變化影響，不直接代表照護需求、醫療可近性或退休適合度。界線為內政部「直轄市、縣市界線」經 taiwan-atlas（MIT）複合投影，澎湖、金門、連江、烏坵以 inset 呈現，非實際相對位置與比例。</p>
+    <h2>引用</h2><p>蕭申渝（2026）。每五個人，就有一位 65 歲以上：臺灣 22 縣市高齡人口占比（2025 年底）。https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-population-2025/</p>
     <p>別讓世界的單薄，奪去你生命的厚度。｜<a href="/">回首頁</a> · <a href="/about/">關於</a></p>
   </footer>
 </main>
@@ -188,7 +191,9 @@ paths.forEach(p=>{
   p.addEventListener('focus',()=>select(p.dataset.name));
   p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(p.dataset.name);}});
 });
-trs.forEach(t=>t.addEventListener('click',()=>select(t.dataset.name)));
+trs.forEach(t=>{t.addEventListener('click',()=>select(t.dataset.name));
+  t.addEventListener('focus',()=>select(t.dataset.name));
+  t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(t.dataset.name);}});});
 select('臺北市');
 </script>
 <script src="../../assets/site.js" defer></script>
