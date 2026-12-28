@@ -19,5 +19,5 @@
 ## 引用原則
 
 引用數字請優先使用作品頁的可引用指標與限制說明；組成變化不等於風險變化，生態相關不等於個人因果。
-- [縣市平均藏起來的事：368 個鄉鎮市區的高齡地圖（2025 年底）](https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-township-2025/): 戶政司 ODRP014 村里資料彙總至 368 鄉鎮市區。65 歲以上占比 9.93%（竹北市）–36.23%（平溪區），中位數 21.62%，100 個 ≥25%；Moran's I 0.456（p=0.001），高齡鄉鎮成群。戶籍不等於實際居住，附可引用 CSV。
+- [縣市平均藏起來的事：368 個鄉鎮市區的高齡地圖（2025 年底）](https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-township-2025/): 戶政司 ODRP014 村里資料彙總至 368 鄉鎮市區。65 歲以上占比 9.93%（竹北市）–36.23%（平溪區），中位數 21.62%，100 個 ≥25%；Moran's I 0.456（p=0.001），高齡鄉鎮成群。戶籍不等於實際居住。經驗貝氏平滑驗證極端值非小人口噪音（僅 2/368 跨色階），頁面含原始值/全域EB/局部EB切換，附可引用 CSV。
 - [What County Averages Hide: Aging Across Taiwan's 368 Townships](https://shen-yu-hsiao-site.pages.dev/en/works/taiwan-aging-township-2025/): English summary. 65+ share 9.93–36.23% across 368 townships, median 21.62%, Moran's I 0.456.
