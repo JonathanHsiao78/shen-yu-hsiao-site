@@ -6,6 +6,7 @@
 
 - [台灣死因結構 2008–2025](https://shen-yu-hsiao-site.pages.dev/works/taiwan-cause-of-death-structure-2008-2025/): 衛福部死因統計（dataset 46077）組成分析。2025 年 65 歲以上死亡占全年死亡 76.2%（分母為全年死亡人數 199,576 人），高於 2008 年的 67.7%；組成指標，無人口分母，不代表個人死亡風險。附可引用指標 CSV 與引用格式。
 - [建構臺灣鄉鎮傳染病社會脆弱性指數（2024）](https://shen-yu-hsiao-site.pages.dev/works/taiwan-social-vulnerability-index-2024/): 陽明交大碩士論文。3 構面、7 因素，48 個候選變數入選 41 個，三項結果各建 0–100 指數（各用 18／21／23 個變數）；空間誤差模型 R² 0.336–0.829（in-sample 上限）。生態層次關聯，不代表個人因果。論文全文 https://thesis.lib.nycu.edu.tw/handle/20.500.14371/3859
+- [Social Vulnerability Indices for Infectious Diseases in Taiwan's Townships (2024) — citable summary](https://shen-yu-hsiao-site.pages.dev/en/works/taiwan-social-vulnerability-index-2024/#abstract): English abstract, methods note, full 41-variable table (direction, source, year, level, index membership C/F/A), key findings and limitations. Three indices use 18/21/23 variables; spatial error model R² 0.562/0.336/0.829 are in-sample upper bounds; ecological associations, not causation.
 
 - [每五個人，就有一位 65 歲以上：臺灣 22 縣市高齡人口占比（2025 年底）](https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-population-2025/): 內政部戶政司 ODRP014 村里單一年齡人口逐村里彙總。全國 65 歲以上占戶籍人口 20.06%（4,673,155 ÷ 23,299,132），22 縣市中 14 個超過 20%；最高臺北市 24.18%，最低新竹縣 15.08%。戶籍人口不等於實際居住，占比不直接代表照護需求。附可引用 CSV。
 
