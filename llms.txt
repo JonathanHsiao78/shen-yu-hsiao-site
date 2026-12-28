@@ -9,6 +9,8 @@
 
 - [每五個人，就有一位 65 歲以上：臺灣 22 縣市高齡人口占比（2025 年底）](https://shen-yu-hsiao-site.pages.dev/works/taiwan-aging-population-2025/): 內政部戶政司 ODRP014 村里單一年齡人口逐村里彙總。全國 65 歲以上占戶籍人口 20.06%（4,673,155 ÷ 23,299,132），22 縣市中 14 個超過 20%；最高臺北市 24.18%，最低新竹縣 15.08%。戶籍人口不等於實際居住，占比不直接代表照護需求。附可引用 CSV。
 
+- [One in Five Is 65 or Older: Aging Population Share in Taiwan (End of 2025)](https://shen-yu-hsiao-site.pages.dev/en/works/taiwan-aging-population-2025/): English summary. 65+ share of registered population 20.06% nationally; Taipei City 24.18% highest, Hsinchu County 15.08% lowest.
+
 ## 關於
 
 - [關於](https://shen-yu-hsiao-site.pages.dev/about/): 經歷、學歷與專業連結。
